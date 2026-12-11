@@ -8,10 +8,10 @@
 {
   zen = {
     pname = "zen";
-    version = "1.25.1b";
+    version = "1.26b";
     src = fetchurl {
-      url = "https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen.linux-x86_64.tar.xz";
-      sha256 = "sha256-NmzFRPa0sEGBXn9HUu3CtJHmqLCpQ9K8sE/nzZRa/yk=";
+      url = "https://github.com/zen-browser/desktop/releases/download/1.26b/zen.linux-x86_64.tar.xz";
+      sha256 = "sha256-KZbEMMHT5pzA4Y1WLUK+rxB0mmtEyPkQThRc7h5/lR0=";
     };
   };
 }
